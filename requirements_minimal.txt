@@ -1,0 +1,5 @@
+# Мінімальні залежності для роботи бота
+python-telegram-bot==21.0
+yt-dlp
+requests
+python-dotenv

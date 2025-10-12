@@ -1,0 +1,12 @@
+python-telegram-bot>=20.0
+ffmpeg-python
+flask
+gunicorn
+psycopg2-binary
+requests
+spotipy
+yt-dlp
+python-dotenv
+requests-toolbelt
+ffmpeg-python
+aiohttp
